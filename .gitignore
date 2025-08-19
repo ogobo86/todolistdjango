@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Archivos de entorno
+.env
+
+# Archivos de bases de datos
+db.sqlite3
+
+# Archivos de migración (opcionales si no quieres compartirlas)
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
+# Archivos de logs
+*.log
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db

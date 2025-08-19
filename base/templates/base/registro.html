@@ -1,0 +1,22 @@
+{% extends 'base/index.html' %}
+{% block content %}
+
+<div class="barra-superior">
+    <h1>Registrarse</h1>
+</div>
+
+<div class="cuerpo-tarjeta" > 
+    <form method="POST">
+    {% csrf_token %}
+    <lab>{{form.username.label}}</lab>
+        {{form.username}}
+    <lab>{{form.password1.label}}</lab>
+        {{form.password1}}
+    <lab>{{form.password2.label}}</lab>
+        {{form.password2}}
+    <input style="margin-top: 10px;" class="boton" type="submit" value="Registar">
+    </form>
+    <p> Ya tienes una cuenta? <a href="{% url 'login' %}"> Ingresa </a></p>
+
+</div>
+{% endblock content %}
